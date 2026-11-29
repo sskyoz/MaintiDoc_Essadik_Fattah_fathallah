@@ -1,0 +1,16 @@
+# Utilisateurs fictifs MaintiDoc — contrôle d'accès L2
+utilisateurs:
+  tech_pompes:
+    nom: "Technicien pompes"
+    groupes:
+      - techniciens_pompes
+  tech_compresseurs:
+    nom: "Technicien compresseurs"
+    groupes:
+      - techniciens_compresseurs
+  responsable:
+    nom: "Responsable maintenance"
+    groupes:
+      - responsables
+      - techniciens_pompes
+      - techniciens_compresseurs

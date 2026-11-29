@@ -1,0 +1,7 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,Qdrant Documentation — Filtering and Payload,Qdrant,documentation,2025-01,https://qdrant.tech/documentation/concepts/filtering/,metadonnees ; acces,2026-11-29,ESSADIK
+S2,BGE M3-Embedding: Multi-Lingual Multi-Functionality Multi-Granularity Text Embedding,BAAI / Chen et al.,article,2024-02,https://arxiv.org/abs/2402.03216,recherche ; indexation,2026-11-29,FATTAH
+S3,Learning Transferable Visual Models From Natural Language Supervision (CLIP),OpenAI / Radford et al.,article,2021-02,https://arxiv.org/abs/2103.00020,recherche_multimodale,2026-11-29,FATHALLAH
+S4,OpenCLIP — models and training,LAION / mlfoundations,documentation,2024-06,https://github.com/mlfoundations/open_clip,recherche_multimodale ; encodeur,2026-11-29,ESSADIK
+S5,Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods,Cormack et al.,article,2009-07,https://dl.acm.org/doi/10.1145/1571941.1572114,recherche_hybride ; fusion,2026-11-29,FATTAH
+S6,Sentence-Transformers Documentation,UKPLab,documentation,2025-03,https://www.sbert.net/,indexation ; evaluation,2026-11-29,FATHALLAH

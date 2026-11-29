@@ -1,0 +1,3 @@
+composant,option,qualite,temps,memoire,licence,decision
+OCR,rapidocr,2/2 docs avec mots-clés titre ; 4742 caractères / 6 pages,78.2s pour 2 pdf_scanne,232 Mo RSS approx,Apache-2.0,Retenu (portabilité clone / CI)
+OCR,tesseract,2/2 docs avec mots-clés titre ; 5157 caractères / 6 pages,25.4s pour 2 pdf_scanne,271 Mo RSS approx,Apache-2.0,Écarté comme défaut (binaire Tesseract + tessdata requis)
