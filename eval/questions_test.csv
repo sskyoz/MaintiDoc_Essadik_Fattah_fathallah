@@ -18,4 +18,4 @@ Q16,Trouve une figure similaire au panneau pompe B,corpus/raw/POMPE-B-01/photo/p
 Q17,Panneau avec voyant orange allumé (ambigu pompe vs compresseur B),corpus/raw/COMP-B-02/photo/photo_panneau_comp_b/2026-11/photo_panneau_comp_b.jpg,responsable,photo_panneau_comp_b p.1,photo
 Q18,Quelles sont les interventions ouvertes sur POMPE-A-01 ?,,tech_pompes,historique_pompe_a p.2,texte
 Q19,Quel est le code E58 et sur quel équipement ?,,tech_pompes,codes_alarme_pompe_b p.2,ambigu
-Q20,Montre le schéma du circuit hydraulique pompe A,corpus/raw/POMPE-A-01/schema/schema_pompe_a/v1.0_2025-01/schema_pompe_a.pdf,tech_pompes,schema_pompe_a p.1,photo
+Q20,Montre le schéma du circuit hydraulique pompe A,,tech_pompes,schema_pompe_a p.1,texte

@@ -75,13 +75,15 @@ def main() -> int:
         n_eval = 0
         for row in rows:
             attendus = _parse_attendus(row["elements_attendus"])
-            photo = row.get("photo") or None
+            photo = (row.get("photo") or "").strip()
+            photo_path = None
             if photo:
                 photo_path = ROOT / photo if not Path(photo).is_file() else Path(photo)
-                if not photo_path.is_file():
+                if (
+                    not photo_path.is_file()
+                    or photo_path.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
+                ):
                     photo_path = None
-            else:
-                photo_path = None
 
             # questions d'accès refusé : succès = aucun hit interdit / liste vide OK
             if row["elements_attendus"].lower().startswith("aucun"):
