@@ -8,6 +8,7 @@ data/qdrant_l2/
 data/_tmp_upload/
 data/raw_llm/
 eval/benchmark_ocr_detail.json
+dist/
 __pycache__/
 *.pyc
 mlruns/
