@@ -176,7 +176,11 @@ def ingerer_document(
         for nom in ("texte_complet.txt", "elements.json"):
             f = output_dir / nom
             if f.exists():
-                f.unlink()
+                try:
+                    f.unlink()
+                except PermissionError:
+                    # Windows : fichier parfois encore ouvert par un autre process
+                    pass
     output_dir.mkdir(parents=True, exist_ok=True)
 
     format_doc = fiche_doc.get("format", "pdf_texte")

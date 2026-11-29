@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le code E41 sur la pompe A ?,,tech_pompes,codes_alarme_pompe_a p.2,texte
+Q02,Quel est le seuil de température pour l'alarme E41 de la pompe HX-200 ?,,tech_pompes,codes_alarme_pompe_a p.2,contradictoire
+Q03,Quel couple de serrage pour la vidange du carter de palier pompe A (procédure à jour) ?,,tech_pompes,proc_vidange_pompe_a_v2 p.3,contradictoire
+Q04,Que dit l'ancienne procédure de vidange pompe A sur le couple ?,,tech_pompes,proc_vidange_pompe_a_v1 p.2,contradictoire
+Q05,Où se trouve le capteur de température de palier sur le schéma pompe A ?,,tech_pompes,schema_pompe_a p.2,texte
+Q06,Comment démarrer la pompe HX-200 ?,,tech_pompes,proc_demarrage_pompe_a p.2,texte
+Q07,Que signifie E41 sur le compresseur VS-55 ?,,tech_compresseurs,codes_alarme_comp_a p.2,ambigu
+Q08,Comment purger le séparateur / condensats du compresseur B ?,,tech_compresseurs,proc_purge_comp_b p.2,texte
+Q09,Que contient la note de service compresseurs ?,,tech_pompes,aucun (accès refusé),acces
+Q10,Que contient la note de service compresseurs ?,,responsable,note_service_compresseurs p.1,acces
+Q11,Quelle pression de refoulement attendue au démarrage pompe A ?,,tech_pompes,proc_demarrage_pompe_a p.2,texte
+Q12,Quels EPI pour les pompes centrifuges (fiche générale) ?,,tech_pompes,fiche_securite_generale_pompes p.1,texte
+Q13,Que signifie le voyant orange sur le panneau pompe A ?,,tech_pompes,manuel_pompe_a p.18,texte
+Q14,Identifie le panneau de commande pompe A à partir de la photo,corpus/raw/POMPE-A-01/photo/photo_panneau_pompe_a/2026-11/photo_panneau_pompe_a.jpg,tech_pompes,photo_panneau_pompe_a p.1,photo
+Q15,Identifie le panneau compresseur A (code E41 affiché),corpus/raw/COMP-A-01/photo/photo_panneau_comp_a/2026-11/photo_panneau_comp_a.jpg,tech_compresseurs,photo_panneau_comp_a p.1,photo
+Q16,Trouve une figure similaire au panneau pompe B,corpus/raw/POMPE-B-01/photo/photo_panneau_pompe_b/2026-11/photo_panneau_pompe_b.jpg,tech_pompes,photo_panneau_pompe_b p.1,photo
+Q17,Panneau avec voyant orange allumé (ambigu pompe vs compresseur B),corpus/raw/COMP-B-02/photo/photo_panneau_comp_b/2026-11/photo_panneau_comp_b.jpg,responsable,photo_panneau_comp_b p.1,photo
+Q18,Quelles sont les interventions ouvertes sur POMPE-A-01 ?,,tech_pompes,historique_pompe_a p.2,texte
+Q19,Quel est le code E58 et sur quel équipement ?,,tech_pompes,codes_alarme_pompe_b p.2,ambigu
+Q20,Montre le schéma du circuit hydraulique pompe A,corpus/raw/POMPE-A-01/schema/schema_pompe_a/v1.0_2025-01/schema_pompe_a.pdf,tech_pompes,schema_pompe_a p.1,photo
